@@ -10,6 +10,8 @@
 ![URP](https://img.shields.io/badge/Render-URP%203D-6f42c1)
 ![C#](https://img.shields.io/badge/C%23-no%20PhysX-d63384)
 
+<img src="Docs/gameplay.gif" width="270" alt="Проходження першого рівня">
+
 <img src="Docs/wall.jpg" width="24%" alt="Діра прорізає стіну"> <img src="Docs/brackets.jpg" width="24%" alt="Скоби з кульками"> <img src="Docs/triangles.jpg" width="24%" alt="Рухомі стіни з трикутниками"> <img src="Docs/levels.jpg" width="24%" alt="Вибір рівня">
 
 </div>
