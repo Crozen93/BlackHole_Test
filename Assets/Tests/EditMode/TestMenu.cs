@@ -5,7 +5,7 @@ using UnityEngine;
 namespace BlackHoleGame.Tests
 {
     // One button for all tests: first the fast ones, then the ones that play the game.
-    // The result is written to the console. Details are in Window / General / Test Runner.
+    // The result is written to the console and to TestReport.md. Details are in Window / General / Test Runner.
     [InitializeOnLoad]
     public static class TestMenu
     {
@@ -45,6 +45,8 @@ namespace BlackHoleGame.Tests
                 string summary = $"Tests: {result.PassCount} passed, {result.FailCount} failed, {result.Duration:0} s";
                 if (result.FailCount > 0) Debug.LogError(summary);
                 else Debug.Log(summary);
+
+                TestReport.Save(result, result.Test.TestMode);
 
                 if (!SessionState.GetBool(PlayModeIsNext, false)) return;
 

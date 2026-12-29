@@ -17,7 +17,7 @@
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
-/[Bb]uild/
+/[Bb]uild/*
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
@@ -117,3 +117,6 @@ InitTestScene*.unity*
 /.vscode/
 /[Tt]z/
 /ProjectSettings/Packages/com.unity.ai.assistant/
+
+# The Android build is kept in the repository
+!/[Bb]uild/RADIAL-*.apk
