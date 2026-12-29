@@ -1,0 +1,9 @@
+{
+    "name": "BlackHoleGame",
+    "rootNamespace": "BlackHoleGame",
+    "references": [
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": false
+}

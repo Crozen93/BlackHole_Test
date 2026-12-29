@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5206f45453de42a459bf29b1a1d51804, type: 3}
+  m_Name: Level_03
+  m_EditorClassIdentifier: BlackHoleGame::BlackHoleGame.LevelConfig
+  scrollSpeed: 1.9
+  gap: 3.5
+  theme: {fileID: 11400000, guid: 9001d84a8b133b942bb162b5482160ac, type: 2}
+  blocks:
+  - {fileID: 11400000, guid: df8f51e1431a41c41858e9d3fe26549f, type: 2}
+  - {fileID: 11400000, guid: 095d2f8f25c2c114ab7b5c1cc7c545a5, type: 2}
+  - {fileID: 11400000, guid: 9f5a4c8b117716147b6421e56a062a31, type: 2}

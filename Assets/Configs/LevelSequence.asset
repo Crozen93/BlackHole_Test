@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4a8ce22dc929e148aad4c493b9df9ca, type: 3}
+  m_Name: LevelSequence
+  m_EditorClassIdentifier: 
+  staticLevels:
+  - {fileID: 11400000, guid: dcb5efea39d62ab4da88684f2f72dae9, type: 2}
+  - {fileID: 11400000, guid: 5cdd823c3500e8443aa78eda930b14cd, type: 2}
+  - {fileID: 11400000, guid: a44a2e82331aa344f96b882ea7f64413, type: 2}
+  - {fileID: 11400000, guid: 5dcba82eddd9b0d46bb45c1ec3ed34fc, type: 2}
+  - {fileID: 11400000, guid: 064713183cfd1af4d89909ba1ccdb811, type: 2}
+  blockLibrary:
+  - {fileID: 11400000, guid: bcff57385f1885b49a8ed164541b71c5, type: 2}
+  - {fileID: 11400000, guid: 095d2f8f25c2c114ab7b5c1cc7c545a5, type: 2}
+  - {fileID: 11400000, guid: 6fa8393ce995b1c4287adb1d8d79f5f7, type: 2}
+  - {fileID: 11400000, guid: 60577fb1cf5a4064c919f8356213c009, type: 2}
+  - {fileID: 11400000, guid: 68b6fa188e1187048ba176939c6159c2, type: 2}
+  - {fileID: 11400000, guid: df8f51e1431a41c41858e9d3fe26549f, type: 2}
+  - {fileID: 11400000, guid: 9f5a4c8b117716147b6421e56a062a31, type: 2}
+  - {fileID: 11400000, guid: 3347209cf48b8a14e8ec7bcf59080c72, type: 2}
+  - {fileID: 11400000, guid: 0900cec46c155cc4fb4fb7a56e561c47, type: 2}
+  templates:
+  - name: Easy-Medium-Easy
+    pattern: 000000000100000000000000i
+  - name: Medium-Hard-Medium
+    pattern: 010000000200000001000000i
+  scrollSpeed: 2.1
+  gap: 3.5
+  themes:
+  - {fileID: 11400000, guid: a05787c22fe671348b9bda03d5f367d4, type: 2}
+  - {fileID: 11400000, guid: efc7c8c6a671726419026a106cfbf457, type: 2}
+  - {fileID: 11400000, guid: 9001d84a8b133b942bb162b5482160ac, type: 2}
+  - {fileID: 11400000, guid: dec060e5cad7682419e20e0c669451ee, type: 2}
+  - {fileID: 11400000, guid: cc6afd2e0762b1141a306ddfc68bae98, type: 2}

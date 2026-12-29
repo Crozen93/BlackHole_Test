@@ -1,0 +1,13 @@
+{
+    "name": "BlackHoleGame.Editor",
+    "rootNamespace": "BlackHoleGame.Editor",
+    "references": [
+        "BlackHoleGame",
+        "Unity.InputSystem",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}
