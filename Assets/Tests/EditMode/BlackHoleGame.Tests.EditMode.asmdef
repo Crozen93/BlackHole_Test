@@ -1,0 +1,22 @@
+{
+    "name": "BlackHoleGame.Tests.EditMode",
+    "rootNamespace": "BlackHoleGame.Tests",
+    "references": [
+        "BlackHoleGame",
+        "BlackHoleGame.Editor",
+        "BlackHoleGame.Tests.PlayMode",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}
